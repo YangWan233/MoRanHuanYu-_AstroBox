@@ -1,0 +1,24 @@
+{
+  "item": {
+    "name": "墨染寰宇",
+    "description": "精心挑选的六张中国画， 传统纪年记时，十余种篆刻组件，此版本为预览版，有预览版水印，购买链接：https://afdian.com/item/e897e0aa8bd011f085295254001e7c00",
+    "preview": [
+      "preview1.png",
+      "preview2.png"
+    ],
+    "icon": "icon.png",
+    "source_url": "",
+    "author": [
+      {
+        "name": "YangWan233",
+        "author_url": "https://www.bandbbs.cn/members/302677/"
+      }
+    ]
+  },
+  "downloads": {
+    "n67": {
+      "version": "1.0.0",
+      "file_name": "MRHY.bin"
+    }
+  }
+}
